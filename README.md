@@ -1,6 +1,7 @@
 # HLTH-20037: Formal Systems Theory for Integrating Maternal Mental Health into MCH Programmes (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20037-maternal-mental-health-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20037-maternal-mental-health-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468229.svg)](https://doi.org/10.5281/zenodo.25468229)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) resolution of the core health-systems questions in **HLTH-20037** (Atif Rahman, Pamela J. Surkan, Claudina E. Cayetano, Patrick Rwagatare, and Kim E. Dickson, *"Grand Challenges: Integrating Maternal Mental Health into Maternal and Child Health Programmes"*, *PLOS Medicine* **10**(5), e1001442, 2013, `doi:10.1371/journal.pmed.1001442`).
 
@@ -19,3 +20,9 @@ lean --version   # leanprover/lean4:v4.36.0
 lean MaternalMentalHealthResolution.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25468229](https://doi.org/10.5281/zenodo.25468229)
+- **Concept DOI (all versions):** [10.5281/zenodo.25468228](https://doi.org/10.5281/zenodo.25468228)
+- **Zenodo Record:** https://zenodo.org/records/25468229
