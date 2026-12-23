@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20037: Care Cascades, Dyadic Multipliers, Task-Shifting Dominance, and Stepped-Care Optimality in Maternal Mental Health"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20037: HLTH-20037: Formal Systems Theory for Integrating Maternal Mental Health into MCH Programmes (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20037-maternal-mental-health-lean4"
 doi: "10.5281/zenodo.25468229"
 license: MIT

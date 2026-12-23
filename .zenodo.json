@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20037: HLTH-20037: Formal Systems Theory for Integrating Maternal Mental Health into MCH Programmes (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20037</strong> (Atif Rahman, Pamela J. Surkan, Claudina E. Cayetano, Patrick Rwagatare, and Kim E. Dickson, <em>Grand Challenges: Integrating Maternal Mental Health into Maternal and Child Health Programmes</em>, <em>PLOS Medicine</em> *<em>10</em>*(5). It formalizes idealized mathematical structures related to <strong>HLTH-20037: Formal Systems Theory for Integrating Maternal Mental Health into MCH Programmes (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 1 main theorem is proved: (1) <code>integrated_cascade_dominates_standalone</code> (integrated cascade dominates standalone) establishes <code>s · t − s · u · t = s · t · (1 − u) ∧ s · u · t &lt; s · t</code>. A concrete exact-rational witness <code>task_shifting_lmic_witness</code> over <code>RatQ</code> verifies <code>(mkQ 4 5) / (mkQ 10 1) &lt; (mkQ 3 5) / (mkQ 2 1)</code>.</p><p>All proofs are machine-checked in <code>MaternalMentalHealthResolution.lean</code> (1,226 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20037-maternal-mental-health-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "maternal",
+    "mental",
+    "health"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pmed.1001442",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
